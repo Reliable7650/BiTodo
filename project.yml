@@ -1,0 +1,26 @@
+name: BiTodo
+options:
+  bundleIdPrefix: io.github.reliable7650
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.4"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  BiTodo:
+    type: application
+    platform: macOS
+    sources:
+      - BiTodo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.reliable7650.bitodo
+        INFOPLIST_KEY_LSUIElement: true
+        INFOPLIST_KEY_CFBundleDisplayName: BiTodo
+        GENERATE_INFOPLIST_FILE: true
+        CODE_SIGN_STYLE: Automatic
+        PRODUCT_NAME: BiTodo
+        SWIFT_STRICT_CONCURRENCY: complete

@@ -1,0 +1,21 @@
+# Xcode
+DerivedData/
+.derivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+Icon?
+
+# Archives and packaged apps
+*.xcarchive
+*.dSYM
+*.app
+*.zip
